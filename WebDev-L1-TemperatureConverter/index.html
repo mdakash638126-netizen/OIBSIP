@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple temperature converter for Celsius, Fahrenheit and Kelvin.">
+    <title>Temperature Converter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="page-wrapper">
+        <section class="converter-card">
+
+            <div class="top-label">
+                <span class="temperature-icon">°</span>
+                <span>Temperature Tools</span>
+            </div>
+
+            <header class="header">
+                <p class="eyebrow">SIMPLE UNIT CONVERSION</p>
+                <h1>Temperature <span>Converter</span></h1>
+                <p class="subtitle">
+                    Convert temperatures between Celsius, Fahrenheit and Kelvin
+                    quickly and accurately.
+                </p>
+            </header>
+
+            <form id="converterForm" novalidate>
+                <div class="input-section">
+
+                    <div class="field-group">
+                        <label for="temperature">Enter Temperature</label>
+                        <input
+                            type="number"
+                            id="temperature"
+                            name="temperature"
+                            placeholder="e.g. 25"
+                            step="any"
+                            autocomplete="off"
+                            required
+                        >
+                    </div>
+
+                    <div class="field-group">
+                        <label for="unit">Select Unit</label>
+                        <select id="unit" name="unit">
+                            <option value="C">Celsius (°C)</option>
+                            <option value="F">Fahrenheit (°F)</option>
+                            <option value="K">Kelvin (K)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="convert-button">
+                    Convert Temperature
+                    <span aria-hidden="true">→</span>
+                </button>
+
+                <p id="message" class="message" role="alert" aria-live="polite"></p>
+            </form>
+
+            <section class="results-section" aria-live="polite">
+                <div class="results-heading">
+                    <div>
+                        <p class="eyebrow">CONVERSION RESULTS</p>
+                        <h2>Converted Values</h2>
+                    </div>
+                    <span class="result-indicator">3 Units</span>
+                </div>
+
+                <div class="results-grid">
+                    <article class="result-card">
+                        <span class="unit-symbol">°C</span>
+                        <p class="result-label">Celsius</p>
+                        <h3 id="celsiusResult">—</h3>
+                    </article>
+
+                    <article class="result-card">
+                        <span class="unit-symbol">°F</span>
+                        <p class="result-label">Fahrenheit</p>
+                        <h3 id="fahrenheitResult">—</h3>
+                    </article>
+
+                    <article class="result-card">
+                        <span class="unit-symbol">K</span>
+                        <p class="result-label">Kelvin</p>
+                        <h3 id="kelvinResult">—</h3>
+                    </article>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>Accurate conversions. Simple experience.</p>
+                <span>Built with HTML, CSS & JavaScript</span>
+            </footer>
+
+        </section>
+    </main>
+
+</body>
+</html>
